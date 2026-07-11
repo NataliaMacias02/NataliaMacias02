@@ -1,16 +1,39 @@
-## Hi there 👋
+# Hi, I'm Natalia 👋
 
-<!--
-**NataliaMacias02/NataliaMacias02** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+### Junior Full-Stack Developer
 
-Here are some ideas to get you started:
+I'm a Software Engineering student from Aguascalientes, Mexico, passionate about backend development, secure APIs, and software architecture.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+Currently building projects with JavaScript, Node.js, Express, MongoDB, and SQL while continuously improving my software engineering skills.
+
+---
+
+## 💻 Technical Skills
+
+- JavaScript
+- TypeScript
+- Node.js
+- Express.js
+- MongoDB
+- MySQL
+- HTML5
+- CSS3
+- Git
+- Postman
+- Figma
+
+---
+
+## 🌱 Currently Learning
+
+- Software Architecture
+- Secure API Development
+- Backend Best Practices
+- Full-Stack Development
+
+---
+
+## 📫 Connect with Me
+
+- LinkedIn: www.linkedin.com/in/natalia-macías-garcía-801187379
+- Email: natalia.maciasgarcia3@gmail.com
