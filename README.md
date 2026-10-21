@@ -1,8 +1,6 @@
 # Hi, I'm Natalia 👋
 
-### Junior Full-Stack Developer
-
-I'm a Software Engineering student from Aguascalientes, Mexico, passionate about backend development, secure APIs, and software architecture.
+I'm a Software Engineering student from Aguascalientes, Mexico, passionate about frontend and backend development, secure APIs, and software architecture.
 
 Currently building projects with JavaScript, Node.js, Express, MongoDB, and SQL while continuously improving my software engineering skills.
 
@@ -21,15 +19,16 @@ Currently building projects with JavaScript, Node.js, Express, MongoDB, and SQL 
 - Git
 - Postman
 - Figma
+- React
 
 ---
 
 ## 🌱 Currently Learning
 
+- Frontend
 - Software Architecture
 - Secure API Development
 - Backend Best Practices
-- Full-Stack Development
 
 ---
 
